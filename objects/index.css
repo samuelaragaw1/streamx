@@ -1,0 +1,54 @@
+* {
+    color: rgb(236, 236, 236);
+    padding: 0px;
+    margin: 0px;
+}
+html {
+    height: 100%;
+}
+body {
+    background-image: url('/images/Bodybackground.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100%;
+}
+#back_g {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0), rgb(0, 0, 0));
+    height: inherit;
+}
+/*Header =================================================*/
+header {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    border: 2px solid white;
+}
+/*dummy part*/
+#dummy {
+    flex: 1;
+}
+/*The Title============*/
+#fifa_logo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid white;
+}
+img[alt="fifa26"] {
+    margin-top: 2rem;
+    height: 120px;
+    width: 120px;
+    margin-bottom: 2rem;
+}
+h1 {
+    font-size: 2.5rem;
+}
+/*The languge section ===*/
+#lang_op {
+    flex: 1;
+}
+
